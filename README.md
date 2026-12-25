@@ -5,6 +5,6 @@
 - **[Планер](https://github.com/funnynewguy001/Planer)**: планировщик каптов на 3D-карте Лос-Сантоса
 - **[Otus Check](https://github.com/funnynewguy001/otus-check)**: проверка компьютера на читы перед вступлением в семью
 
-Это мой официальный аккаунт. Скачивайте мои программы только отсюда.
+Это мой официальный аккаунт. Скачивайте мои программы только отсюда или с сайта [otusrp.dpdns.org](https://otusrp.dpdns.org). Подтверждённая страница на GitHub: [Otus](https://github.com/otus-rp).
 
 <sub>Программы неофициальные и не связаны с Majestic RP и Rockstar Games.</sub>
